@@ -15,12 +15,12 @@
     "verify:ci": "bun run format:check && bun run typecheck && bun run test && bun run build"
   },
   "dependencies": {
-    "jose": "6.2.13",
-    "firebase-admin": "14.5.0",
-    "rate-limiter-flexible": "11.2.3"
+    "jose": "6.2.19",
+    "firebase-admin": "14.5.1",
+    "rate-limiter-flexible": "11.6.2"
   },
   "devDependencies": {
-    "@types/bun": "1.4.3",
+    "@types/bun": "1.4.5",
     "typescript": "7.0.2"
   },
   "packageManager": "bun@1.4.4"
